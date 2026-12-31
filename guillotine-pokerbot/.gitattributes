@@ -1,0 +1,5 @@
+# Preserve original bot hashes on Windows clones.
+bots/** -text
+research/** -text
+*.md text eol=lf
+*.pdf binary

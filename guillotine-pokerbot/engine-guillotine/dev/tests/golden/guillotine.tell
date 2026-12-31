@@ -1,0 +1,16 @@
+#!tell 2 match=m_golden_guillotine engine=1.0.0 hands=12 stack=5000 sb=10 bb=20
+#a Alice
+#b Bob
+1	A	QsJc TcTh	ck/kk/kk/xk,k-Qd/kk	Qd8s8c 4h 3d	-20	3,4
+2	B	QsJc TcTh	ck/kk/kk/xJc,k+Qd/kk	Qd8s8c 4h 3d	+20	3,4
+3	A	QsJc TcTh	ck/kk/kk/xk,Th+Qd/kk	Qd8s8c 4h 3d	+20	3,4
+4	B	QsJc TcTh	ck/kk/kk/xJc,Th-Qd/kk	Qd8s8c 4h 3d	-20	3,4
+5	A	Ad3c QcJd	ck/kk/kk/xk,k-Kh/kk	Kh9h5c 2h Ks	+20	3,4
+6	B	Ad3c QcJd	ck/kk/kk/xk,k-9c/kk	9c9d4s 9h 2c	+20	3,4
+7	A	Ad3c KcJd	ck/kk/kk/xk,k-Qh/kk	QhQc4s Qd Qs	+20	3,4
+8	B	AsAh KcKd	r5000c///xk,k-Ks/	Ks7h2c 5d 9s	+5000	3,4
+9	A	AsAh KcKd	r5000c///xk,Kc+Ks/	Ks7h2c 5d 9s	+5000	3,4
+10	B	Ad3c QcJd	ck/kk/kk/xk!t,k!i-Kh/kk	Kh9h5c 2h Ks	+20	3,4
+11	A	7s7d AcKc	ck/kk/kk/x7d,k+Ah/r40f	Ah7c2d 3h Jd	-20	3,4
+12	B	QsQd Kd4c	ck/kk/kk/xk,Kd+Ac/kk	Ac9d6h 2s Kh	+20	3,4
+#= net=10080,-10080 hands=12 showdowns=11 time_ms=36,48 illegal=0,1 timeouts=1,0 cuts=7 sacrifices=2,3

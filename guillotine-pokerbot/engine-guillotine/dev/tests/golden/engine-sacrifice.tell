@@ -1,0 +1,44 @@
+#!tell 2 match=m_engine_sacrifice engine=1.0.0rc1 hands=40 stack=5000 sb=10 bb=20 phase=local
+#a Engine sacrificer
+#b Engine sacrificer
+1	A	Th8h Qs7s	ck/kk/kk/xTh,Qs-Ah/kk	Ah7h4c Jd Kd	-20	0,0
+2	B	5h2s Ks4c	ck/kk/kk/x5h,Ks-Kc/kk	Kc7c5d 9h 9d	+20	0,0
+3	A	Qc2c 4d2d	ck/kk/kk/xQc,4d-8h/kk	8h6h3d 8d 2s	+20	0,0
+4	B	3sJc 9hTc	ck/kk/kk/x3s,9h-Ad/kk	Ad4c6c 9c 7h	-20	0,0
+5	A	Kd5d Th6h	ck/kk/kk/xKd,Th-Ac/kk	QsAcAh 7s 6d	-20	0,0
+6	B	Qh8c 4dTh	ck/kk/kk/xQh,4d-Ks/kk	4h4cJd Ks 6h	-20	0,0
+7	A	3sJd As5h	ck/kk/kk/x3s,As-9s/kk	3c9s2c 2d 6c	+20	0,0
+8	B	KsQc Ts6d	ck/kk/kk/xKs,Ts-Ah/kk	3d7sKd Jc Ah	+20	0,0
+9	A	6s4d Kd3s	ck/kk/kk/x6s,Kd-Ts/kk	2h5dTs Tc 6d	+20	0,0
+10	B	9cAc 7d8c	ck/kk/kk/x9c,7d-As/kk	As3d3h 2h 8d	-20	0,0
+11	A	3d5h 7d4s	ck/kk/kk/x3d,7d-As/kk	Qs7h9h As 9d	-20	0,0
+12	B	5dQd Jd9s	ck/kk/kk/x5d,Jd-Ad/kk	Ad9dQs 8s 5c	+20	0,0
+13	A	2hJd 2s2d	ck/kk/kk/x2h,2s-Ac/kk	5c8h4s Ac 7s	-20	0,0
+14	B	5d9s 6d9h	ck/kk/kk/x5d,6d-Qc/kk	Jh6sQc Qs 7c	-20	0,0
+15	A	6cJh Kc7s	ck/kk/kk/x6c,Kc-Qh/kk	6hQhQs 3h 9d	+20	0,0
+16	B	9sQh Kd9d	ck/kk/kk/x9s,Kd-Kc/kk	7d6sQc 5c Kc	+20	0,0
+17	A	2d5c 7hKc	ck/kk/kk/x2d,7h-Ac/kk	8cQsTc 8d Ac	-20	0,0
+18	B	2cTs 8hQh	ck/kk/kk/x2c,8h-Ks/kk	9dKs2d 9s Jh	+20	0,0
+19	A	4c8c Kh5s	ck/kk/kk/x4c,Kh-Jc/kk	TdJc9s Ts 9h	-20	0,0
+20	B	8s6d 7c8d	ck/kk/kk/x8s,7c-Jd/kk	Jd2dTc Jh 7d	-20	0,0
+21	A	9sKh JhKd	ck/kk/kk/x9s,Jh-Qh/kk	Qh5h7s 3h 7h	-20	0,0
+22	B	JhAd AsAc	ck/kk/kk/xJh,As-Tc/kk	8cTc6h 6d 7h	-20	0,0
+23	A	4hKc 6h2s	ck/kk/kk/x4h,6h-Qh/kk	ThQh7h Js 6d	-20	0,0
+24	B	Ac3h 7h7s	ck/kk/kk/xAc,7h-Ah/kk	AhTc7c Js 9c	-20	0,0
+25	A	7sKs Jh9h	ck/kk/kk/x7s,Jh-Ac/kk	Kh9cAc 2h Tc	+20	0,0
+26	B	6sKh 7h9s	ck/kk/kk/x6s,7h-Ah/kk	4c9hJs Ah 4h	-20	0,0
+27	A	4d8c 6c3s	ck/kk/kk/x4d,6c-Ks/kk	TsJdKs 4h 5d	+20	0,0
+28	B	6h5s Td3d	ck/kk/kk/x6h,Td-Ad/kk	2sAd4c 9h Kc	-20	0,0
+29	A	JsTd 8dTs	ck/kk/kk/xJs,8d-Kh/kk	2cKh3d 7d 8h	-20	0,0
+30	B	Kd8s 9h9d	ck/kk/kk/xKd,9h-Th/kk	5h7d2d 5c Th	-20	0,0
+31	A	Qd7d TcKs	ck/kk/kk/xQd,Tc-Ad/kk	2cAdJc 8h Jd	-20	0,0
+32	B	6sQh 6c5h	ck/kk/kk/x6s,6c-Qc/kk	6d9h2d Th Qc	+20	0,0
+33	A	Ad8h Ah5h	ck/kk/kk/xAd,Ah-Ks/kk	KsJc5c 2d 3c	-20	0,0
+34	B	3d7d 6hAd	ck/kk/kk/x3d,6h-Qh/kk	QhTs9d 3s Js	+20	0,0
+35	A	5h9h 6d2s	ck/kk/kk/x5h,6d-Kc/kk	5dKc6h 8d 5s	+20	0,0
+36	B	Kd3h TdTh	ck/kk/kk/xKd,Td-Kh/kk	Qh5s4h Kh Jh	-20	0,0
+37	A	Ac2c 6hTc	ck/kk/kk/xAc,6h-Ks/kk	6c8h5s Ks 9c	-20	0,0
+38	B	5s8d Td2d	ck/kk/kk/x5s,Td-Kc/kk	3hKc2c 6s Jc	-20	0,0
+39	A	JsJc 4hAd	ck/kk/kk/xJs,4h-Th/kk	2s8d8h 7c Th	+20	0,0
+40	B	KsKh Td4s	ck/kk/kk/xKs,Td-Qh/kk	Qh4d7s 3s Jh	+20	0,0
+#= net=-160,160 hands=40 showdowns=40 time_ms=0,0 illegal=0,0 timeouts=0,0 cuts=40 sacrifices=0,0

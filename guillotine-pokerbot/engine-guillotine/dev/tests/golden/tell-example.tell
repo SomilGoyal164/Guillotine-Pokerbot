@@ -1,0 +1,9 @@
+#!tell 2 match=m_8f2c1a engine=1.0.0 hands=5 stack=5000 sb=10 bb=20
+#a Notato
+#b Fold Club
+1	A	AsKd 8h7c	r60c/kk/r120c/xk,k-Ks/kk	2c7d9h Ks 3s	-180	14,31
+2	B	Qh4c 9s9d	f		+10	2,1
+3	A	Td9d AhAc	r60r180c/r300f	5s6s7c	-180	9,40
+4	B	Qd3c Jh2s	r60f!t		-20	2000,2
+5	A	QsJc TcTh	ck/kk/kk/xJc,k+Qd/kk	Qd8s8c 4h 3d	+20	6,5
+#= net=-350,350 hands=5 showdowns=2 time_ms=2031,79 illegal=0,0 timeouts=1,0 cuts=1 sacrifices=1,0

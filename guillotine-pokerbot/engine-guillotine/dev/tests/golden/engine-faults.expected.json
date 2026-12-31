@@ -1,0 +1,552 @@
+{
+ "header": {
+  "match": "m_engine_faults",
+  "engine": "1.0.0rc1",
+  "hands": 12,
+  "stack": 5000,
+  "sb": 10,
+  "bb": 20,
+  "phase": "local",
+  "a": "Engine garbage",
+  "b": "Engine slow"
+ },
+ "hands": [
+  {
+   "hand": 1,
+   "button": "A",
+   "holes": {
+    "a": [
+     "Jc",
+     "Qs"
+    ],
+    "b": [
+     "8h",
+     "Qd"
+    ]
+   },
+   "segments": [
+    {
+     "kind": "bet",
+     "actions": [
+      {
+       "action": "fold",
+       "forced": "i",
+       "by": "a"
+      }
+     ]
+    }
+   ],
+   "board": [],
+   "net": -10,
+   "time_ms": {
+    "a": 0,
+    "b": 0
+   }
+  },
+  {
+   "hand": 2,
+   "button": "B",
+   "holes": {
+    "a": [
+     "8d",
+     "6h"
+    ],
+    "b": [
+     "Tc",
+     "4s"
+    ]
+   },
+   "segments": [
+    {
+     "kind": "bet",
+     "actions": [
+      {
+       "action": "fold",
+       "forced": "t",
+       "by": "b"
+      }
+     ]
+    }
+   ],
+   "board": [],
+   "net": 10,
+   "time_ms": {
+    "a": 0,
+    "b": 152
+   }
+  },
+  {
+   "hand": 3,
+   "button": "A",
+   "holes": {
+    "a": [
+     "Ks",
+     "Kh"
+    ],
+    "b": [
+     "7h",
+     "Jc"
+    ]
+   },
+   "segments": [
+    {
+     "kind": "bet",
+     "actions": [
+      {
+       "action": "fold",
+       "forced": "i",
+       "by": "a"
+      }
+     ]
+    }
+   ],
+   "board": [],
+   "net": -10,
+   "time_ms": {
+    "a": 0,
+    "b": 0
+   }
+  },
+  {
+   "hand": 4,
+   "button": "B",
+   "holes": {
+    "a": [
+     "Kd",
+     "5c"
+    ],
+    "b": [
+     "4s",
+     "2s"
+    ]
+   },
+   "segments": [
+    {
+     "kind": "bet",
+     "actions": [
+      {
+       "action": "fold",
+       "forced": "t",
+       "by": "b"
+      }
+     ]
+    }
+   ],
+   "board": [],
+   "net": 10,
+   "time_ms": {
+    "a": 0,
+    "b": 153
+   }
+  },
+  {
+   "hand": 5,
+   "button": "A",
+   "holes": {
+    "a": [
+     "8c",
+     "3s"
+    ],
+    "b": [
+     "As",
+     "6c"
+    ]
+   },
+   "segments": [
+    {
+     "kind": "bet",
+     "actions": [
+      {
+       "action": "fold",
+       "forced": "i",
+       "by": "a"
+      }
+     ]
+    }
+   ],
+   "board": [],
+   "net": -10,
+   "time_ms": {
+    "a": 0,
+    "b": 0
+   }
+  },
+  {
+   "hand": 6,
+   "button": "B",
+   "holes": {
+    "a": [
+     "8d",
+     "2d"
+    ],
+    "b": [
+     "3d",
+     "Qs"
+    ]
+   },
+   "segments": [
+    {
+     "kind": "bet",
+     "actions": [
+      {
+       "action": "fold",
+       "forced": "t",
+       "by": "b"
+      }
+     ]
+    }
+   ],
+   "board": [],
+   "net": 10,
+   "time_ms": {
+    "a": 0,
+    "b": 149
+   }
+  },
+  {
+   "hand": 7,
+   "button": "A",
+   "holes": {
+    "a": [
+     "3h",
+     "4c"
+    ],
+    "b": [
+     "Jc",
+     "Ks"
+    ]
+   },
+   "segments": [
+    {
+     "kind": "bet",
+     "actions": [
+      {
+       "action": "call",
+       "by": "a"
+      },
+      {
+       "action": "check",
+       "forced": "t",
+       "by": "b"
+      }
+     ]
+    },
+    {
+     "kind": "bet",
+     "actions": [
+      {
+       "action": "check",
+       "forced": "t",
+       "by": "b"
+      },
+      {
+       "action": "check",
+       "by": "a"
+      }
+     ]
+    },
+    {
+     "kind": "bet",
+     "actions": [
+      {
+       "action": "check",
+       "forced": "t",
+       "by": "b"
+      },
+      {
+       "action": "check",
+       "by": "a"
+      }
+     ]
+    },
+    {
+     "kind": "guillotine",
+     "a": "k",
+     "b": "k",
+     "forced": {
+      "a": "i",
+      "b": "t"
+     },
+     "doomed": "As",
+     "cut": true
+    },
+    {
+     "kind": "bet",
+     "actions": [
+      {
+       "action": "check",
+       "forced": "t",
+       "by": "b"
+      },
+      {
+       "action": "check",
+       "forced": "i",
+       "by": "a"
+      }
+     ]
+    }
+   ],
+   "board": [
+    "3c",
+    "Js",
+    "5s",
+    "As",
+    "4d"
+   ],
+   "net": 20,
+   "time_ms": {
+    "a": 0,
+    "b": 600
+   }
+  },
+  {
+   "hand": 8,
+   "button": "B",
+   "holes": {
+    "a": [
+     "8d",
+     "3c"
+    ],
+    "b": [
+     "Ks",
+     "4h"
+    ]
+   },
+   "segments": [
+    {
+     "kind": "bet",
+     "actions": [
+      {
+       "action": "fold",
+       "forced": "t",
+       "by": "b"
+      }
+     ]
+    }
+   ],
+   "board": [],
+   "net": 10,
+   "time_ms": {
+    "a": 0,
+    "b": 300
+   }
+  },
+  {
+   "hand": 9,
+   "button": "A",
+   "holes": {
+    "a": [
+     "Qc",
+     "6h"
+    ],
+    "b": [
+     "6d",
+     "8s"
+    ]
+   },
+   "segments": [
+    {
+     "kind": "bet",
+     "actions": [
+      {
+       "action": "fold",
+       "forced": "i",
+       "by": "a"
+      }
+     ]
+    }
+   ],
+   "board": [],
+   "net": -10,
+   "time_ms": {
+    "a": 0,
+    "b": 1
+   }
+  },
+  {
+   "hand": 10,
+   "button": "B",
+   "holes": {
+    "a": [
+     "2h",
+     "Th"
+    ],
+    "b": [
+     "Jd",
+     "4s"
+    ]
+   },
+   "segments": [
+    {
+     "kind": "bet",
+     "actions": [
+      {
+       "action": "fold",
+       "forced": "t",
+       "by": "b"
+      }
+     ]
+    }
+   ],
+   "board": [],
+   "net": 10,
+   "time_ms": {
+    "a": 0,
+    "b": 145
+   }
+  },
+  {
+   "hand": 11,
+   "button": "A",
+   "holes": {
+    "a": [
+     "Tc",
+     "6h"
+    ],
+    "b": [
+     "Ac",
+     "7d"
+    ]
+   },
+   "segments": [
+    {
+     "kind": "bet",
+     "actions": [
+      {
+       "action": "call",
+       "by": "a"
+      },
+      {
+       "action": "check",
+       "forced": "t",
+       "by": "b"
+      }
+     ]
+    },
+    {
+     "kind": "bet",
+     "actions": [
+      {
+       "action": "check",
+       "forced": "t",
+       "by": "b"
+      },
+      {
+       "action": "check",
+       "by": "a"
+      }
+     ]
+    },
+    {
+     "kind": "bet",
+     "actions": [
+      {
+       "action": "check",
+       "forced": "t",
+       "by": "b"
+      },
+      {
+       "action": "check",
+       "by": "a"
+      }
+     ]
+    },
+    {
+     "kind": "guillotine",
+     "a": "k",
+     "b": "k",
+     "forced": {
+      "a": "i",
+      "b": "t"
+     },
+     "doomed": "Jh",
+     "cut": true
+    },
+    {
+     "kind": "bet",
+     "actions": [
+      {
+       "action": "check",
+       "forced": "t",
+       "by": "b"
+      },
+      {
+       "action": "check",
+       "forced": "i",
+       "by": "a"
+      }
+     ]
+    }
+   ],
+   "board": [
+    "3h",
+    "2c",
+    "7s",
+    "Jh",
+    "5c"
+   ],
+   "net": -20,
+   "time_ms": {
+    "a": 0,
+    "b": 0
+   }
+  },
+  {
+   "hand": 12,
+   "button": "B",
+   "holes": {
+    "a": [
+     "3c",
+     "8s"
+    ],
+    "b": [
+     "Kd",
+     "Ac"
+    ]
+   },
+   "segments": [
+    {
+     "kind": "bet",
+     "actions": [
+      {
+       "action": "fold",
+       "forced": "t",
+       "by": "b"
+      }
+     ]
+    }
+   ],
+   "board": [],
+   "net": 10,
+   "time_ms": {
+    "a": 0,
+    "b": 0
+   }
+  }
+ ],
+ "footer": {
+  "net": {
+   "a": 20,
+   "b": -20
+  },
+  "hands": 12,
+  "showdowns": 2,
+  "time_ms": {
+   "a": 0,
+   "b": 1500
+  },
+  "illegal": {
+   "a": 8,
+   "b": 0
+  },
+  "timeouts": {
+   "a": 0,
+   "b": 16
+  },
+  "cuts": 2,
+  "sacrifices": {
+   "a": 0,
+   "b": 0
+  }
+ }
+}

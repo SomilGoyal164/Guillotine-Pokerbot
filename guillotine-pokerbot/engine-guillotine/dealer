@@ -1,0 +1,13 @@
+#!/bin/sh
+# Runs the kit's CLI with the kit's own Python (.venv, made by ./dealer setup),
+# else whatever python3 is on the PATH.
+# Follows symlinks so a link to this file from anywhere on the PATH still finds engine/cli.py.
+self="$0"
+while [ -L "$self" ]; do
+    link=$(readlink "$self")
+    case "$link" in /*) self="$link" ;; *) self="$(dirname "$self")/$link" ;; esac
+done
+kit="$(dirname "$self")"
+python=python3
+[ -x "$kit/.venv/bin/python" ] && python="$kit/.venv/bin/python"
+exec "$python" "$kit/engine/cli.py" "$@"

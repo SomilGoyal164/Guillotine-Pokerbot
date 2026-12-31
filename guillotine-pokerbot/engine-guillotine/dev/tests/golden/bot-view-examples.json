@@ -1,0 +1,802 @@
+{
+ "source": "contracts/bot-view.md, Examples (vendored; refresh with the contract)",
+ "messages": [
+  {
+   "type": "hand_start",
+   "seq": 1,
+   "view": {
+    "hand": 1,
+    "hands": 5,
+    "seat": "A",
+    "button": true,
+    "street": 0,
+    "phase": "bet",
+    "board": [],
+    "doomed_card": null,
+    "cut_card": null,
+    "my_cards": [
+     "As",
+     "Kd"
+    ],
+    "my_sacrificed_card": null,
+    "opp_sacrificed_card": null,
+    "my_stack": 4990,
+    "opp_stack": 4980,
+    "my_wager": 10,
+    "opp_wager": 20,
+    "pot": 30,
+    "cost_to_call": 10,
+    "legal_actions": [],
+    "raise_bounds": null,
+    "history": [
+     {
+      "street": 0,
+      "by": "me",
+      "action": "blind",
+      "to": 10
+     },
+     {
+      "street": 0,
+      "by": "opp",
+      "action": "blind",
+      "to": 20
+     }
+    ],
+    "bankroll": 0,
+    "time_bank_ms": 30000
+   }
+  },
+  {
+   "type": "act",
+   "seq": 2,
+   "view": {
+    "hand": 1,
+    "hands": 5,
+    "seat": "A",
+    "button": true,
+    "street": 0,
+    "phase": "bet",
+    "board": [],
+    "doomed_card": null,
+    "cut_card": null,
+    "my_cards": [
+     "As",
+     "Kd"
+    ],
+    "my_sacrificed_card": null,
+    "opp_sacrificed_card": null,
+    "my_stack": 4990,
+    "opp_stack": 4980,
+    "my_wager": 10,
+    "opp_wager": 20,
+    "pot": 30,
+    "cost_to_call": 10,
+    "legal_actions": [
+     "fold",
+     "call",
+     "raise"
+    ],
+    "raise_bounds": {
+     "min": 40,
+     "max": 5000
+    },
+    "history": [
+     {
+      "street": 0,
+      "by": "me",
+      "action": "blind",
+      "to": 10
+     },
+     {
+      "street": 0,
+      "by": "opp",
+      "action": "blind",
+      "to": 20
+     }
+    ],
+    "bankroll": 0,
+    "time_bank_ms": 30000
+   }
+  },
+  {
+   "type": "act",
+   "seq": 3,
+   "view": {
+    "hand": 1,
+    "hands": 5,
+    "seat": "A",
+    "button": true,
+    "street": 3,
+    "phase": "bet",
+    "board": [
+     "2c",
+     "7d",
+     "9h"
+    ],
+    "doomed_card": null,
+    "cut_card": null,
+    "my_cards": [
+     "As",
+     "Kd"
+    ],
+    "my_sacrificed_card": null,
+    "opp_sacrificed_card": null,
+    "my_stack": 4940,
+    "opp_stack": 4940,
+    "my_wager": 0,
+    "opp_wager": 0,
+    "pot": 120,
+    "cost_to_call": 0,
+    "legal_actions": [
+     "check",
+     "raise"
+    ],
+    "raise_bounds": {
+     "min": 20,
+     "max": 4940
+    },
+    "history": [
+     {
+      "street": 0,
+      "by": "me",
+      "action": "blind",
+      "to": 10
+     },
+     {
+      "street": 0,
+      "by": "opp",
+      "action": "blind",
+      "to": 20
+     },
+     {
+      "street": 0,
+      "by": "me",
+      "action": "raise",
+      "to": 60
+     },
+     {
+      "street": 0,
+      "by": "opp",
+      "action": "call",
+      "to": 60
+     },
+     {
+      "street": 3,
+      "by": "opp",
+      "action": "check"
+     }
+    ],
+    "bankroll": 0,
+    "time_bank_ms": 30000
+   }
+  },
+  {
+   "type": "act",
+   "seq": 4,
+   "view": {
+    "hand": 1,
+    "hands": 5,
+    "seat": "A",
+    "button": true,
+    "street": 4,
+    "phase": "bet",
+    "board": [
+     "2c",
+     "7d",
+     "9h",
+     "Ks"
+    ],
+    "doomed_card": null,
+    "cut_card": null,
+    "my_cards": [
+     "As",
+     "Kd"
+    ],
+    "my_sacrificed_card": null,
+    "opp_sacrificed_card": null,
+    "my_stack": 4940,
+    "opp_stack": 4820,
+    "my_wager": 0,
+    "opp_wager": 120,
+    "pot": 240,
+    "cost_to_call": 120,
+    "legal_actions": [
+     "fold",
+     "call",
+     "raise"
+    ],
+    "raise_bounds": {
+     "min": 240,
+     "max": 4940
+    },
+    "history": [
+     {
+      "street": 0,
+      "by": "me",
+      "action": "blind",
+      "to": 10
+     },
+     {
+      "street": 0,
+      "by": "opp",
+      "action": "blind",
+      "to": 20
+     },
+     {
+      "street": 0,
+      "by": "me",
+      "action": "raise",
+      "to": 60
+     },
+     {
+      "street": 0,
+      "by": "opp",
+      "action": "call",
+      "to": 60
+     },
+     {
+      "street": 3,
+      "by": "opp",
+      "action": "check"
+     },
+     {
+      "street": 3,
+      "by": "me",
+      "action": "check"
+     },
+     {
+      "street": 4,
+      "by": "opp",
+      "action": "raise",
+      "to": 120
+     }
+    ],
+    "bankroll": 0,
+    "time_bank_ms": 30000
+   }
+  },
+  {
+   "type": "act",
+   "seq": 5,
+   "view": {
+    "hand": 1,
+    "hands": 5,
+    "seat": "A",
+    "button": true,
+    "street": 5,
+    "phase": "guillotine",
+    "board": [
+     "2c",
+     "7d",
+     "9h",
+     "Ks",
+     "3s"
+    ],
+    "doomed_card": "Ks",
+    "cut_card": null,
+    "my_cards": [
+     "As",
+     "Kd"
+    ],
+    "my_sacrificed_card": null,
+    "opp_sacrificed_card": null,
+    "my_stack": 4820,
+    "opp_stack": 4820,
+    "my_wager": 0,
+    "opp_wager": 0,
+    "pot": 360,
+    "cost_to_call": 0,
+    "legal_actions": [
+     "keep",
+     "sacrifice"
+    ],
+    "raise_bounds": null,
+    "history": [
+     {
+      "street": 0,
+      "by": "me",
+      "action": "blind",
+      "to": 10
+     },
+     {
+      "street": 0,
+      "by": "opp",
+      "action": "blind",
+      "to": 20
+     },
+     {
+      "street": 0,
+      "by": "me",
+      "action": "raise",
+      "to": 60
+     },
+     {
+      "street": 0,
+      "by": "opp",
+      "action": "call",
+      "to": 60
+     },
+     {
+      "street": 3,
+      "by": "opp",
+      "action": "check"
+     },
+     {
+      "street": 3,
+      "by": "me",
+      "action": "check"
+     },
+     {
+      "street": 4,
+      "by": "opp",
+      "action": "raise",
+      "to": 120
+     },
+     {
+      "street": 4,
+      "by": "me",
+      "action": "call",
+      "to": 120
+     }
+    ],
+    "bankroll": 0,
+    "time_bank_ms": 30000
+   }
+  },
+  {
+   "type": "act",
+   "seq": 6,
+   "view": {
+    "hand": 1,
+    "hands": 5,
+    "seat": "A",
+    "button": true,
+    "street": 5,
+    "phase": "bet",
+    "board": [
+     "2c",
+     "7d",
+     "9h",
+     "3s"
+    ],
+    "doomed_card": "Ks",
+    "cut_card": "Ks",
+    "my_cards": [
+     "As",
+     "Kd"
+    ],
+    "my_sacrificed_card": null,
+    "opp_sacrificed_card": null,
+    "my_stack": 4820,
+    "opp_stack": 4820,
+    "my_wager": 0,
+    "opp_wager": 0,
+    "pot": 360,
+    "cost_to_call": 0,
+    "legal_actions": [
+     "check",
+     "raise"
+    ],
+    "raise_bounds": {
+     "min": 20,
+     "max": 4820
+    },
+    "history": [
+     {
+      "street": 0,
+      "by": "me",
+      "action": "blind",
+      "to": 10
+     },
+     {
+      "street": 0,
+      "by": "opp",
+      "action": "blind",
+      "to": 20
+     },
+     {
+      "street": 0,
+      "by": "me",
+      "action": "raise",
+      "to": 60
+     },
+     {
+      "street": 0,
+      "by": "opp",
+      "action": "call",
+      "to": 60
+     },
+     {
+      "street": 3,
+      "by": "opp",
+      "action": "check"
+     },
+     {
+      "street": 3,
+      "by": "me",
+      "action": "check"
+     },
+     {
+      "street": 4,
+      "by": "opp",
+      "action": "raise",
+      "to": 120
+     },
+     {
+      "street": 4,
+      "by": "me",
+      "action": "call",
+      "to": 120
+     },
+     {
+      "street": 5,
+      "by": "me",
+      "action": "keep"
+     },
+     {
+      "street": 5,
+      "by": "opp",
+      "action": "keep"
+     },
+     {
+      "street": 5,
+      "by": "opp",
+      "action": "check"
+     }
+    ],
+    "bankroll": 0,
+    "time_bank_ms": 30000
+   }
+  },
+  {
+   "type": "hand_end",
+   "seq": 7,
+   "view": {
+    "hand": 1,
+    "hands": 5,
+    "seat": "A",
+    "button": true,
+    "street": 5,
+    "phase": "over",
+    "board": [
+     "2c",
+     "7d",
+     "9h",
+     "3s"
+    ],
+    "doomed_card": "Ks",
+    "cut_card": "Ks",
+    "my_cards": [
+     "As",
+     "Kd"
+    ],
+    "my_sacrificed_card": null,
+    "opp_sacrificed_card": null,
+    "my_stack": 4820,
+    "opp_stack": 4820,
+    "my_wager": 0,
+    "opp_wager": 0,
+    "pot": 360,
+    "cost_to_call": 0,
+    "legal_actions": [],
+    "raise_bounds": null,
+    "history": [
+     {
+      "street": 0,
+      "by": "me",
+      "action": "blind",
+      "to": 10
+     },
+     {
+      "street": 0,
+      "by": "opp",
+      "action": "blind",
+      "to": 20
+     },
+     {
+      "street": 0,
+      "by": "me",
+      "action": "raise",
+      "to": 60
+     },
+     {
+      "street": 0,
+      "by": "opp",
+      "action": "call",
+      "to": 60
+     },
+     {
+      "street": 3,
+      "by": "opp",
+      "action": "check"
+     },
+     {
+      "street": 3,
+      "by": "me",
+      "action": "check"
+     },
+     {
+      "street": 4,
+      "by": "opp",
+      "action": "raise",
+      "to": 120
+     },
+     {
+      "street": 4,
+      "by": "me",
+      "action": "call",
+      "to": 120
+     },
+     {
+      "street": 5,
+      "by": "me",
+      "action": "keep"
+     },
+     {
+      "street": 5,
+      "by": "opp",
+      "action": "keep"
+     },
+     {
+      "street": 5,
+      "by": "opp",
+      "action": "check"
+     },
+     {
+      "street": 5,
+      "by": "me",
+      "action": "check"
+     }
+    ],
+    "bankroll": -180,
+    "time_bank_ms": 29986
+   },
+   "result": {
+    "delta": -180,
+    "ended_by": "showdown",
+    "opp_cards": [
+     "8h",
+     "7c"
+    ]
+   }
+  },
+  {
+   "type": "hand_end",
+   "seq": 14,
+   "view": {
+    "hand": 3,
+    "hands": 5,
+    "seat": "A",
+    "button": true,
+    "street": 3,
+    "phase": "over",
+    "board": [
+     "5s",
+     "6s",
+     "7c"
+    ],
+    "doomed_card": null,
+    "cut_card": null,
+    "my_cards": [
+     "Td",
+     "9d"
+    ],
+    "my_sacrificed_card": null,
+    "opp_sacrificed_card": null,
+    "my_stack": 4820,
+    "opp_stack": 4520,
+    "my_wager": 0,
+    "opp_wager": 300,
+    "pot": 660,
+    "cost_to_call": 0,
+    "legal_actions": [],
+    "raise_bounds": null,
+    "history": [
+     {
+      "street": 0,
+      "by": "me",
+      "action": "blind",
+      "to": 10
+     },
+     {
+      "street": 0,
+      "by": "opp",
+      "action": "blind",
+      "to": 20
+     },
+     {
+      "street": 0,
+      "by": "me",
+      "action": "raise",
+      "to": 60
+     },
+     {
+      "street": 0,
+      "by": "opp",
+      "action": "raise",
+      "to": 180
+     },
+     {
+      "street": 0,
+      "by": "me",
+      "action": "call",
+      "to": 180
+     },
+     {
+      "street": 3,
+      "by": "opp",
+      "action": "raise",
+      "to": 300
+     },
+     {
+      "street": 3,
+      "by": "me",
+      "action": "fold"
+     }
+    ],
+    "bankroll": -350,
+    "time_bank_ms": 29975
+   },
+   "result": {
+    "delta": -180,
+    "ended_by": "fold",
+    "opp_cards": null
+   }
+  },
+  {
+   "type": "act",
+   "seq": 23,
+   "view": {
+    "hand": 5,
+    "hands": 5,
+    "seat": "A",
+    "button": true,
+    "street": 5,
+    "phase": "bet",
+    "board": [
+     "Qd",
+     "8s",
+     "8c",
+     "4h",
+     "3d"
+    ],
+    "doomed_card": "Qd",
+    "cut_card": null,
+    "my_cards": [
+     "Qs"
+    ],
+    "my_sacrificed_card": "Jc",
+    "opp_sacrificed_card": null,
+    "my_stack": 4980,
+    "opp_stack": 4980,
+    "my_wager": 0,
+    "opp_wager": 0,
+    "pot": 40,
+    "cost_to_call": 0,
+    "legal_actions": [
+     "check",
+     "raise"
+    ],
+    "raise_bounds": {
+     "min": 20,
+     "max": 4980
+    },
+    "history": [
+     {
+      "street": 0,
+      "by": "me",
+      "action": "blind",
+      "to": 10
+     },
+     {
+      "street": 0,
+      "by": "opp",
+      "action": "blind",
+      "to": 20
+     },
+     {
+      "street": 0,
+      "by": "me",
+      "action": "call",
+      "to": 20
+     },
+     {
+      "street": 0,
+      "by": "opp",
+      "action": "check"
+     },
+     {
+      "street": 3,
+      "by": "opp",
+      "action": "check"
+     },
+     {
+      "street": 3,
+      "by": "me",
+      "action": "check"
+     },
+     {
+      "street": 4,
+      "by": "opp",
+      "action": "check"
+     },
+     {
+      "street": 4,
+      "by": "me",
+      "action": "check"
+     },
+     {
+      "street": 5,
+      "by": "me",
+      "action": "sacrifice",
+      "card": "Jc"
+     },
+     {
+      "street": 5,
+      "by": "opp",
+      "action": "keep"
+     },
+     {
+      "street": 5,
+      "by": "opp",
+      "action": "check"
+     }
+    ],
+    "bankroll": -370,
+    "time_bank_ms": 27975
+   }
+  },
+  {
+   "type": "act",
+   "seq": 51,
+   "view": {
+    "hand": 8,
+    "hands": 12,
+    "seat": "B",
+    "button": true,
+    "street": 0,
+    "phase": "bet",
+    "board": [],
+    "doomed_card": null,
+    "cut_card": null,
+    "my_cards": [
+     "Kc",
+     "Kd"
+    ],
+    "my_sacrificed_card": null,
+    "opp_sacrificed_card": null,
+    "my_stack": 4990,
+    "opp_stack": 4980,
+    "my_wager": 10,
+    "opp_wager": 20,
+    "pot": 30,
+    "cost_to_call": 10,
+    "legal_actions": [
+     "fold",
+     "call",
+     "raise"
+    ],
+    "raise_bounds": {
+     "min": 40,
+     "max": 5000
+    },
+    "history": [
+     {
+      "street": 0,
+      "by": "me",
+      "action": "blind",
+      "to": 10
+     },
+     {
+      "street": 0,
+      "by": "opp",
+      "action": "blind",
+      "to": 20
+     }
+    ],
+    "bankroll": -60,
+    "time_bank_ms": 29972
+   }
+  }
+ ]
+}

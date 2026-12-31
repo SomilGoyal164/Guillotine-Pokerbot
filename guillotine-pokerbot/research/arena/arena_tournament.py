@@ -1,0 +1,74 @@
+"""Academic mock contests only. Shared engine with matched deals and both seats."""
+import csv, json, math, sys, time
+from collections import Counter
+from concurrent.futures import ThreadPoolExecutor, as_completed
+from itertools import combinations, product
+from pathlib import Path
+from engine.engine import run_match
+from engine.rules import Game
+
+root=Path(__file__).resolve().parent
+out,stage,seeds_arg,contestants,*rest=sys.argv[1:]
+seeds=[int(x) for x in seeds_arg.split(',')]
+names=contestants.split(',')
+opps=rest[0].split(',') if rest else []
+pairs=list(product(names,opps)) if opps else list(combinations(names,2))
+assert all(a!=b for a,b in pairs)
+paths={}
+for seed in seeds:
+    folder=root/'arena_test_copies'/stage/str(seed)
+    folder.mkdir(parents=True,exist_ok=True)
+    for n in sorted(set(names+opps)):
+        src=(root/'bots'/f'{n}.py').read_text()
+        assert src.count('self.rng = Random()')==1,n
+        # identical RNG seed per deck for replayable policies; no edit to originals.
+        path=folder/(n+'.py')
+        src=src.replace('self.rng = Random()',f'self.rng = Random({seed+718811})')
+        src=src.replace('self.plan_rng = Random()',f'self.plan_rng = Random({seed+271828})')
+        path.write_text(src)
+        paths[n,seed]=path
+
+def features(r,seat):
+    cnt=Counter()
+    for h in r.hands:
+        pf=[e for e in h.history if e['street']==0 and e['action']!='blind']
+        own_limp=False; opp_raised=False; own_raised=False
+        for e in pf:
+            if e['seat']!=seat:
+                if e['action']=='raise':opp_raised=True
+                continue
+            action=e['action']
+            if opp_raised and action in ('fold','call','raise'):
+                cnt['face_raise']+=1;cnt['fold_raise']+=action=='fold'
+                if own_limp and not own_raised:
+                    cnt['face_raise_after_limp']+=1;cnt['fold_raise_after_limp']+=action=='fold'
+                opp_raised=False
+            if action=='call' and not own_raised and not any(x['action']=='raise' for x in pf[:pf.index(e)]):
+                own_limp=True
+            if action=='raise':own_raised=True;cnt['preflop_raise']+=1
+            if action=='fold':cnt['preflop_fold']+=1
+        if len(h.dealt_board)>=3:cnt['flop_seen']+=1
+        if len(h.dealt_board)>=5:cnt['river_seen']+=1
+        if h.showdown:cnt['showdown_net']+=h.net[seat]
+        elif any(e['seat']==seat and e['action']=='fold' for e in pf):cnt['preflop_fold_net']+=h.net[seat]
+    return {k:cnt[k] for k in ['face_raise','fold_raise','face_raise_after_limp','fold_raise_after_limp','preflop_raise','preflop_fold','flop_seen','river_seen','showdown_net','preflop_fold_net']}
+
+def play(job):
+    a,b,seed,swap=job
+    if swap:a,b=b,a
+    start=time.monotonic()
+    r=run_match(paths[a,seed],paths[b,seed],seed,game=Game(hands=1000))
+    st=r.stats();net=st['net']['a']
+    row=dict(stage=stage,a=a,b=b,seed=seed,swapped=int(swap),hands=st['hands'],net_a=net,score_a=1/(1+math.exp(-net/7000)),time_a_ms=st['time_ms']['a'],time_b_ms=st['time_ms']['b'],illegal_a=st['illegal']['a'],illegal_b=st['illegal']['b'],timeouts_a=st['timeouts']['a'],timeouts_b=st['timeouts']['b'],outcome_a=r.outcome['a'].category,outcome_b=r.outcome['b'].category,showdowns=st['showdowns'],sacs_a=st['sacrifices']['a'],sacs_b=st['sacrifices']['b'],elapsed_s=round(time.monotonic()-start,3))
+    row.update({f'a_{k}':v for k,v in features(r,'a').items()})
+    row.update({f'b_{k}':v for k,v in features(r,'b').items()})
+    return row
+
+jobs=[(a,b,s,sw) for a,b in pairs for s in seeds for sw in (False,True)]
+with open(out,'w',newline='') as f,ThreadPoolExecutor(max_workers=2) as ex:
+    writer=None
+    for fut in as_completed([ex.submit(play,j) for j in jobs]):
+        row=fut.result()
+        if writer is None:writer=csv.DictWriter(f,fieldnames=row.keys());writer.writeheader()
+        writer.writerow(row);f.flush()
+        print(row,flush=True)

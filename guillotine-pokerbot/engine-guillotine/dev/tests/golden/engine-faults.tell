@@ -1,0 +1,16 @@
+#!tell 2 match=m_engine_faults engine=1.0.0rc1 hands=12 stack=5000 sb=10 bb=20 phase=local
+#a Engine garbage
+#b Engine slow
+1	A	JcQs 8hQd	f!i		-10	0,0
+2	B	8d6h Tc4s	f!t		+10	0,152
+3	A	KsKh 7hJc	f!i		-10	0,0
+4	B	Kd5c 4s2s	f!t		+10	0,153
+5	A	8c3s As6c	f!i		-10	0,0
+6	B	8d2d 3dQs	f!t		+10	0,149
+7	A	3h4c JcKs	ck!t/k!tk/k!tk/xk!i,k!t-As/k!tk!i	3cJs5s As 4d	+20	0,600
+8	B	8d3c Ks4h	f!t		+10	0,300
+9	A	Qc6h 6d8s	f!i		-10	0,1
+10	B	2hTh Jd4s	f!t		+10	0,145
+11	A	Tc6h Ac7d	ck!t/k!tk/k!tk/xk!i,k!t-Jh/k!tk!i	3h2c7s Jh 5c	-20	0,0
+12	B	3c8s KdAc	f!t		+10	0,0
+#= net=20,-20 hands=12 showdowns=2 time_ms=0,1500 illegal=8,0 timeouts=0,16 cuts=2 sacrifices=0,0
